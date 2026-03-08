@@ -1,0 +1,1 @@
+We are using the claude opus 4.6 model. As long as no other model is explicitly specified.

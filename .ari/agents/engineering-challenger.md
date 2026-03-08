@@ -1,0 +1,1 @@
+../../.wai/skills/wai-challenge/agents/engineering-challenger.md
